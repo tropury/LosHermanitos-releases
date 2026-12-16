@@ -2,7 +2,7 @@
 
 Compartilhe a tela do seu PC com os amigos por um link. Eles assistem no navegador, sem instalar nada.
 
-![Painel de quem transmite](docs/painel-v2.5.0.jpg)
+![Painel de quem transmite](docs/painel-v2.6.0.jpg)
 
 | Quem assiste abre o link | Assistindo |
 |---|---|
