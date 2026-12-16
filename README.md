@@ -2,6 +2,16 @@
 
 Compartilhe a tela do seu PC com os amigos por um link. Eles assistem no navegador, sem instalar nada.
 
+![Painel de quem transmite](docs/painel.jpg)
+
+| Quem assiste abre o link | Assistindo |
+|---|---|
+| ![Tela de entrada](docs/entrada.jpg) | ![Assistindo](docs/assistindo.jpg) |
+
+![Multistream: várias telas juntas, com miniaturas ao lado](docs/multistream.jpg)
+
+<sub>Imagens de exemplo: as telas transmitidas são cenas de demonstração.</sub>
+
 ## Baixar
 
 👉 **[Baixar a versão mais nova](https://github.com/tropury/LosHermanitos-releases/releases/latest)**: pegue o `LosHermanitos-X.Y.zip`.
