@@ -10,6 +10,10 @@ Compartilhe a tela do seu PC com os amigos por um link. Eles assistem no navegad
 
 ![Multistream: várias telas juntas, com miniaturas ao lado](docs/multistream.jpg)
 
+| Discord e sala da turma | Amigo da sala entra sozinho como miniatura |
+|---|---|
+| ![Discord e sala da turma](docs/discord-sala.jpg) | ![Sala da turma](docs/sala-miniatura.jpg) |
+
 <sub>Imagens de exemplo: as telas transmitidas são cenas de demonstração.</sub>
 
 ## Baixar
