@@ -2,7 +2,7 @@
 
 Compartilhe a tela do seu PC com os amigos por um link. Eles assistem no navegador, sem instalar nada.
 
-![Painel de quem transmite](docs/painel-v2.6.0.jpg)
+![Painel de quem transmite](docs/painel-v2.8.0.jpg)
 
 | Quem assiste abre o link | Assistindo |
 |---|---|
@@ -24,6 +24,7 @@ Compartilhe a tela do seu PC com os amigos por um link. Eles assistem no navegad
 2. Dê dois cliques. Se o Windows avisar (SmartScreen), clique em **Mais informações → Executar assim mesmo**.
 3. Na primeira vez ele baixa o túnel do Cloudflare e cria o atalho na área de trabalho.
 4. Espere o card **Link para os amigos** ficar verde, copie o link e clique em **Compartilhar tela**.
+   A sua live abre sozinha numa aba do navegador, sem som, para você ver o que a turma está vendo.
 
 O app **se atualiza sozinho**: toda vez que abre, ele confere se tem versão nova aqui e instala.
 
