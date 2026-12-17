@@ -12,7 +12,7 @@ Compartilhe a tela do seu PC com os amigos por um link. Eles assistem no navegad
 
 | Discord e sala da turma | Amigo da sala entra sozinho como miniatura |
 |---|---|
-| ![Discord e sala da turma](docs/discord-sala-v2.5.0.jpg) | ![Sala da turma](docs/sala-miniatura-v2.5.0.jpg) |
+| ![Discord e sala da turma](docs/discord-sala-v2.8.1.jpg) | ![Sala da turma](docs/sala-miniatura-v2.5.0.jpg) |
 
 <sub>Imagens de exemplo: as telas transmitidas são cenas de demonstração.</sub>
 
