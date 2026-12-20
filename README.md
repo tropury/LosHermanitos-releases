@@ -2,11 +2,13 @@
 
 Compartilhe a tela do seu PC com os amigos por um link. Eles assistem no navegador, sem instalar nada.
 
-![Painel de quem transmite](docs/painel-v2.8.0.jpg)
+![Painel de quem transmite, com quem está assistindo e o chat](docs/painel-v3.0.0.jpg)
 
-| Quem assiste abre o link | Assistindo |
+| Quem assiste: reações, chat e clipe | Escolher o que transmitir |
 |---|---|
-| ![Tela de entrada](docs/entrada-v2.5.0.jpg) | ![Assistindo](docs/assistindo-v2.5.0.jpg) |
+| ![Assistindo com chat e reações](docs/assistindo-v3.0.0.jpg) | ![Seletor de tela e janelas](docs/seletor-v3.0.0.jpg) |
+
+![Quem assiste abre o link](docs/entrada-v2.5.0.jpg)
 
 ![Multistream: várias telas juntas, com miniaturas ao lado](docs/multistream-v2.5.0.jpg)
 
@@ -18,19 +20,25 @@ Compartilhe a tela do seu PC com os amigos por um link. Eles assistem no navegad
 
 ## Baixar
 
-👉 **[Baixar a versão mais nova](https://github.com/tropury/LosHermanitos-releases/releases/latest)**: pegue o `LosHermanitos-X.Y.zip`.
+👉 **[Baixar a versão mais nova](https://github.com/tropury/LosHermanitos-releases/releases/latest)**: pegue o `LosHermanitos-Setup-X.Y.Z.exe`.
 
-1. Extraia o `LosHermanitos.exe` numa pasta só dele (ex.: `Documentos\LosHermanitos`).
-2. Dê dois cliques. Se o Windows avisar (SmartScreen), clique em **Mais informações → Executar assim mesmo**.
-3. Na primeira vez ele baixa o túnel do Cloudflare e cria o atalho na área de trabalho.
-4. Espere o card **Link para os amigos** ficar verde, copie o link e clique em **Compartilhar tela**.
-   A sua live abre sozinha numa aba do navegador, sem som, para você ver o que a turma está vendo.
+1. Dê dois cliques no instalador. Ele instala sozinho, sem perguntas, e cria o atalho na área de trabalho.
+   Se o Windows avisar (SmartScreen), clique em **Mais informações → Executar assim mesmo** (o app não tem assinatura paga).
+2. Na primeira vez ele baixa o túnel do Cloudflare.
+3. Espere o card **Link para os amigos** ficar verde, copie o link e clique em **Compartilhar tela**.
+   Escolha a tela ou a janela e se vai junto o som do PC inteiro ou só o daquele app.
 
-O app **se atualiza sozinho**: toda vez que abre, ele confere se tem versão nova aqui e instala.
+**Já usa a versão 2?** Não precisa fazer nada: ao abrir, ela baixa e instala a 3 sozinha e traz as suas configurações (apelido, link fixo, webhooks).
 
-**Quem só assiste** não precisa baixar nada: é só abrir o link que o amigo mandar.
+O app **se atualiza sozinho**: baixa a versão nova em segundo plano e instala quando você sai dele
+(menu do ícone perto do relógio → **Sair**). Fechar a janela só esconde o app ali.
 
-Precisa de Windows 10/11 e Chrome ou Edge.
+Atalhos: **Ctrl+Alt+L** começa ou para a transmissão, **Ctrl+Alt+M** liga o modo leve
+(**Ctrl+Alt+K** se o M já for usado por outro programa).
+
+**Quem só assiste** não precisa baixar nada: é só abrir o link que o amigo mandar (até no celular).
+
+Precisa de Windows 10/11.
 
 ---
 Este repositório tem só os executáveis. O código-fonte é privado.
