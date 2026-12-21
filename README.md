@@ -6,7 +6,7 @@ Compartilhe a tela do seu PC com os amigos por um link. Eles assistem no navegad
 
 | Quem assiste: reações, chat e clipe | Escolher o que transmitir |
 |---|---|
-| ![Assistindo com chat e reações](docs/assistindo-v3.0.0.jpg) | ![Seletor de tela e janelas](docs/seletor-v3.0.0.jpg) |
+| ![Assistindo, com o nome do jogo no topo](docs/assistindo-v3.1.0.jpg) | ![Seletor de tela e janelas, com o nome na live](docs/seletor-v3.1.0.jpg) |
 
 ![Quem assiste abre o link](docs/entrada-v2.5.0.jpg)
 
