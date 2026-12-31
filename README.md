@@ -2,15 +2,19 @@
 
 Compartilhe a tela do seu PC com os amigos por um link. Eles assistem no navegador, sem instalar nada.
 
-![Painel de quem transmite, com quem está assistindo e o chat](docs/painel-v3.0.0.jpg)
+![Painel de quem transmite, com quem está assistindo e o chat](docs/painel-v3.4.0.jpg)
 
 | Quem assiste: reações, chat e clipe | Escolher o que transmitir |
 |---|---|
 | ![Assistindo, com o nome do jogo no topo](docs/assistindo-v3.1.0.jpg) | ![Seletor de tela, janela ou câmera, com o nome na live](docs/seletor-v3.2.0.jpg) |
 
-| Câmera do celular: entrar e transmitir |
+| Câmera do celular: entrar, transmitir e escolher para onde vai |
 |---|
-| ![Página do celular: senha da turma e câmera ao vivo](docs/celular-v3.3.0.jpg) |
+| ![Página do celular: senha da turma, câmera ao vivo e quem pode assistir](docs/celular-v3.4.0.jpg) |
+
+| Live privada: só entra quem tem a senha |
+|---|
+| ![Painel com a live privada e a tela de senha de quem abre o link](docs/privada-v3.4.0.jpg) |
 
 ![Quem assiste abre o link](docs/entrada-v2.5.0.jpg)
 
@@ -31,6 +35,8 @@ Compartilhe a tela do seu PC com os amigos por um link. Eles assistem no navegad
 2. Na primeira vez ele baixa o túnel do Cloudflare.
 3. Espere o card **Link para os amigos** ficar verde, copie o link e clique em **Compartilhar tela**.
    Escolha a tela, a janela ou uma câmera e se vai junto o som do PC inteiro ou só o daquele app.
+
+**Live privada:** em "Quem pode assistir", escolha **Só com senha** e mande o convite para quem pode ver.
 
 **Pelo celular:** quem usa o link fixo da turma também transmite a câmera do iPhone ou Android, sem instalar nada.
 
