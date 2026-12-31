@@ -55,7 +55,7 @@ Compartilhe a tela do seu PC com os amigos por um link. Eles assistem no navegad
 O app **se atualiza sozinho**: baixa a versão nova em segundo plano e instala quando você sai dele
 (menu do ícone perto do relógio → **Sair**). Fechar a janela só esconde o app ali.
 
-Atalhos: **Ctrl+Alt+L** começa ou para a transmissão, **Ctrl+Alt+M** liga o modo leve
+Atalhos: **Ctrl+Alt+L** começa ou para a transmissão, **Ctrl+Alt+M** liga o modo leve (com câmeras, usa bem menos processador)
 (**Ctrl+Alt+K** se o M já for usado por outro programa).
 
 **Quem só assiste** não precisa baixar nada: é só abrir o link que o amigo mandar (até no celular).
