@@ -2,7 +2,7 @@
 
 Compartilhe a tela do seu PC com os amigos por um link. Eles assistem no navegador, sem instalar nada.
 
-![Painel de quem transmite, com quem está assistindo e o chat](docs/painel-v3.4.0.jpg)
+![Painel de quem transmite, com quem está assistindo e o chat](docs/painel-v3.5.0.jpg)
 
 | Quem assiste: reações, chat e clipe | Escolher o que transmitir |
 |---|---|
@@ -11,6 +11,10 @@ Compartilhe a tela do seu PC com os amigos por um link. Eles assistem no navegad
 | Câmera do celular: entrar, transmitir e escolher para onde vai |
 |---|
 | ![Página do celular: senha da turma, câmera ao vivo e quem pode assistir](docs/celular-v3.4.0.jpg) |
+
+| Câmeras extras: vários celulares na mesma live, um de cada vez ou todos juntos |
+|---|
+| ![Painel com quatro câmeras em grade e o celular escolhendo qual aparece](docs/cameras-v3.5.0.jpg) |
 
 | Live privada: só entra quem tem a senha |
 |---|
@@ -39,6 +43,8 @@ Compartilhe a tela do seu PC com os amigos por um link. Eles assistem no navegad
 **Live privada:** em "Quem pode assistir", escolha **Só com senha** e mande o convite para quem pode ver.
 
 **Pelo celular:** quem usa o link fixo da turma também transmite a câmera do iPhone ou Android, sem instalar nada.
+
+**Várias câmeras:** outros celulares entram na mesma live como câmera extra. Você escolhe qual aparece ou mostra todas juntas.
 
 **Já usa a versão 2?** Não precisa fazer nada: ao abrir, ela baixa e instala a 3 sozinha e traz as suas configurações (apelido, link fixo, webhooks).
 
