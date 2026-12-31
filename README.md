@@ -8,6 +8,10 @@ Compartilhe a tela do seu PC com os amigos por um link. Eles assistem no navegad
 |---|---|
 | ![Assistindo, com o nome do jogo no topo](docs/assistindo-v3.1.0.jpg) | ![Seletor de tela, janela ou câmera, com o nome na live](docs/seletor-v3.2.0.jpg) |
 
+| Câmera do celular: entrar e transmitir |
+|---|
+| ![Página do celular: senha da turma e câmera ao vivo](docs/celular-v3.3.0.jpg) |
+
 ![Quem assiste abre o link](docs/entrada-v2.5.0.jpg)
 
 ![Multistream: várias telas juntas, com miniaturas ao lado](docs/multistream-v2.5.0.jpg)
@@ -27,6 +31,8 @@ Compartilhe a tela do seu PC com os amigos por um link. Eles assistem no navegad
 2. Na primeira vez ele baixa o túnel do Cloudflare.
 3. Espere o card **Link para os amigos** ficar verde, copie o link e clique em **Compartilhar tela**.
    Escolha a tela, a janela ou uma câmera e se vai junto o som do PC inteiro ou só o daquele app.
+
+**Pelo celular:** quem usa o link fixo da turma também transmite a câmera do iPhone ou Android, sem instalar nada.
 
 **Já usa a versão 2?** Não precisa fazer nada: ao abrir, ela baixa e instala a 3 sozinha e traz as suas configurações (apelido, link fixo, webhooks).
 
